@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DND game</title>
+</head>
+</html>
+
+<body>
+    <h1>DND Adventure Game</h1>
+    <p>Welcome adventurer, Create your character below.</p>
+    <img src="DnD-Symbol.png" width="300" height="250" border = "2">
+    <br><br>
+    
+    <form>
+        <fieldset>
+        <h2>Character Form</h2>
+        Character Name: <input type="text" name="name">
+        <br><br>
+        Password: <input type="password" name="password">
+        <br><br>
+        Age: <input type="number" name="age">
+        <br><br>
+        Select Class:
+        <br>
+        <input type="radio" name="class"> Warrior<br>
+        <input type="radio" name="class"> Mage<br>
+        <input type="radio" name="class"> Archer<br><br>
+
+        Choose Starting Weapon:
+        <select>
+            <option>Sword</option>
+            <option>Bow</option>
+            <option>Magic Staff</option>
+            <option>Dagger</option>
+        </select>
+        <br><br>
+        Starting HP: <input type="number" value="100">
+        <br><br>
+        Skills:
+        <br>
+        <input type="checkbox"> Fire Magic
+        <br>
+        <input type="checkbox"> Healing
+        <br>
+        <input type="checkbox"> Stealth
+        <br>
+        <input type="checkbox"> Sword Mastery
+        <br><br>
+
+        Character Color: <input type="color">
+        <br><br>
+        Story Setting:
+        <br>
+        <textarea placeholder="once a peacfull kingdom, has now fallen in chaos ever since the demon king kidnapped the princess, you and your party of heroes are to go and slay the evil king and bring back peace to the kingdom" rows="5" cols="50"></textarea>
+        <br><br>
+        <input type="submit" value="Start Adventure">
+        <input type="reset" value="Reset">
+    </fieldset>
+    </form>
+    <br>
+    <hr><hr><br>
+    <h2>Game Locations and Monsters</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Location</th>
+            <th>Monster</th>
+            <th>Monster HP</th>
+        </tr>
+        <tr>
+            <td>Dark Forest</td>
+            <td>Goblin</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Dark cave</td>
+            <td>Orcs</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>Ice Cave</td>
+            <td>Ice Dragon</td>
+            <td>200</td>
+        </tr>
+        <tr>
+            <td>Volcano</td>
+            <td>Fire Dragon</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>Haunted Castle</td>
+            <td>Death Knight</td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td>Haunted Castle: Throne Room</td>
+            <td>The Demon King</td>
+            <td>500</td>
+        </tr>
+    </table>
+
+    <br>
+    <h2>Game Rules</h2>
+
+    <ol>
+        <li>Create your character.</li>
+        <li>Choose your class and skills.</li>
+        <li>Travel to locations.</li>
+        <li>Fight monsters and survive.</li>
+    </ol>
+    <h2>Inventory items</h2>
+    <ul>
+        <li>10 Gold coins</li>
+        <li>3 Health potion</li>
+        <li>1 Iron sword</li>
+        <li>1 Magic Ring</li>
+    </ul>
+    <br>
+
+    <p>
+        Visit the town shop:
+        <a href="https://www.dndbeyond.com/equipment">Shop Link</a>
+    </p>
+<footer style="text-align: center;">
+    <hr>
+    <p><b>⚔ Dungeon & Dragons Adventure Game ⚔</b></p>
+    <p><i> Hope you enjoyed</i></p>
+</footer>
+</body>
+
+</html>
